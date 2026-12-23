@@ -198,9 +198,23 @@ export default function Contact() {
                     <div className="flex items-start gap-3">
                       <Phone className="w-5 h-5 mt-0.5 shrink-0 text-gold-600" />
                       <div className="flex flex-wrap gap-x-6 gap-y-1">
-                        <a href="tel:062678859" className="hover:text-gold-700 transition-colors">
-                          電話：<span>(06) 267-8859、(02) 8792-1014（服務時間：週一至週五 08:30–17:00）</span>
-                        </a>
+                        <div>
+                          <span>電話：</span>
+                          <a
+                            href="tel:062678859"
+                            className="hover:text-gold-700 underline-offset-2 hover:underline transition-colors"
+                          >
+                            (06) 267-8859
+                          </a>
+                          <span>、</span>
+                          <a
+                            href="tel:0287921014"
+                            className="hover:text-gold-700 underline-offset-2 hover:underline transition-colors"
+                          >
+                            (02) 8792-1014
+                          </a>
+                          <span className="text-slate-500">（服務時間：週一至週五 08:30–17:00）</span>
+                        </div>
                         <a href="tel:0800600603" className="hover:text-gold-700 transition-colors">
                           24 小時服務專線：<span>0800-600-603</span>
                         </a>
