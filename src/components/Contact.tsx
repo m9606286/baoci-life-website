@@ -213,7 +213,7 @@ export default function Contact() {
                           >
                             (02) 8792-1014
                           </a>
-                          <span className="text-slate-500">（服務時間：週一至週五 08:30–17:00）</span>
+                          <span className="text-slate-500">（服務時間：週一至週五 8:30–17:00）</span>
                         </div>
                         <a href="tel:0800600603" className="hover:text-gold-700 transition-colors">
                           24 小時服務專線：<span>0800-600-603</span>
