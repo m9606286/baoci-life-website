@@ -100,7 +100,7 @@ export default function Footer() {
                   <a href="tel:0287921014" className="hover:text-gold-300 transition-colors">
                     (02) 8792-1014
                   </a>
-                  <span className="text-slate-200">（服務時間：週一至週五 8:30–17:00）</span>
+                  <span className="text-white">服務時間：週一至週五 8:30–17:00</span>
                 </div>
               </li>
               <li className="flex items-center gap-3">
