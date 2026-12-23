@@ -89,11 +89,18 @@ export default function Footer() {
               聯絡方式
             </h3>
             <ul className="space-y-3.5 text-sm text-white">
-              <li className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-gold-300 flex-shrink-0" />
-                <a href="tel:062678859" className="hover:text-gold-300 transition-colors font-['Microsoft_JhengHei']">
-                  電話：(06) 267-8859
-                </a>
+              <li className="flex items-start gap-3">
+                <Phone className="w-4 h-4 text-gold-300 flex-shrink-0 mt-0.5" />
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-1 font-['Microsoft_JhengHei']">
+                  <span>電話：</span>
+                  <a href="tel:062678859" className="hover:text-gold-300 transition-colors">
+                    (06) 267-8859
+                  </a>
+                  <span>、</span>
+                  <a href="tel:0287921014" className="hover:text-gold-300 transition-colors">
+                    (02) 8792-1014
+                  </a>
+                </div>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-gold-300 flex-shrink-0" />
