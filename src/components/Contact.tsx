@@ -197,7 +197,7 @@ export default function Contact() {
                   <div className="space-y-4 text-sm sm:text-base text-slate-700 font-normal">
                     <div className="flex items-start gap-3">
                       <Phone className="w-5 h-5 mt-0.5 shrink-0 text-gold-600" />
-                      <div className="flex flex-wrap gap-x-6 gap-y-1">
+                      <div className="space-y-1">
                         <div>
                           <span>電話：</span>
                           <a
@@ -213,12 +213,16 @@ export default function Contact() {
                           >
                             (02) 8792-1014
                           </a>
-                          <span>（服務時間：週一至週五 8:30–17:00）</span>
                         </div>
-                        <a href="tel:0800600603" className="hover:text-gold-700 transition-colors">
-                          24 小時服務專線：<span>0800-600-603</span>
-                        </a>
+                        <div>服務時間：週一至週五 8:30–17:00</div>
                       </div>
+                    </div>
+
+                    <div className="flex items-center gap-3">
+                      <Phone className="w-5 h-5 shrink-0 text-gold-600" />
+                      <a href="tel:0800600603" className="hover:text-gold-700 transition-colors">
+                        24 小時服務專線：<span>0800-600-603</span>
+                      </a>
                     </div>
 
                     <div className="flex items-start gap-3">
